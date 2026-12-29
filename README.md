@@ -2,7 +2,7 @@
 
 **The online store of a phone and audio accessories brand in Nigeria, where shoppers can try products on with their phone camera.**
 
-Live at **[paulfeng.com](https://paulfeng.com)** · Built and maintained by Chenzo David
+Live at **[paulfeng.com](https://paulfeng.com)** · Built and maintained by [Chenzo David](https://chenzodavid.com)
 
 Paul Feng sells its own power banks, chargers, cables, headsets and earbuds directly to customers. The store covers the full journey: finding a product, trying it on, paying by card, bank transfer or USSD, and following the delivery.
 
@@ -188,4 +188,4 @@ Security details of the live store are deliberately left out of this repository.
 
 ---
 
-© Chenzo David and Paul Feng. All rights reserved. The text and screenshots are shown for portfolio purposes only. No licence to reuse the design, text or images is granted. See [LICENSE](LICENSE).
+© [Chenzo David](https://chenzodavid.com) and Paul Feng. All rights reserved. The text and screenshots are shown for portfolio purposes only. No licence to reuse the design, text or images is granted. See [LICENSE](LICENSE).
